@@ -1,6 +1,6 @@
 # Pruebas Automatizadas E2E Implementando Estrategias De Generación Datos 
 ## Aplicación Ghost (Version 5.22.10)
-Este proyecto permite realizar pruebas automatizadas de extremo a extremo de la aplicación Ghost, haciendo uso del API de Automatización Cypress (https://www.cypress.io/) y para la generación de datos se implementan las estrategias de Datapools a priori, Datapools dinámicos y generación online de datos.
+Este proyecto permite realizar pruebas automatizadas de extremo a extremo de la aplicación Ghost, haciendo uso del API de Automatización Cypress (https://www.cypress.io/) y para la generación de datos se implementan las estrategias de Pool de datos a-priori, Pool de datos (pseudo) aleatorio dinámico y Escenario aleatorio.
 
 # Integrantes
 
