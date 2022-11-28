@@ -1,5 +1,5 @@
 ## Escenarios de prueba 
-El proyecto cuenta con una suite de pruebas principal que tiene 20 escenarios de prueba automatizadas, los cuales se detallan a continuación:
+El proyecto cuenta con una suite de pruebas principal que tiene 8 escenarios de prueba automatizadas y cada uno cuenta con sus sub-escenarios de pruebas implementando las diferentes estrategias de generación de datos mencionadas anteriormente. A continuación, se detalla la información de las pruebas a realizar:
 
 ### Funcionalidades 
 
@@ -15,23 +15,21 @@ El proyecto cuenta con una suite de pruebas principal que tiene 20 escenarios de
 
 | **ID** | **Escenario** | **Descripción** |
 | --- | --- | --- |
-| 01 | Iniciar sesión | Escenario que realiza el login a la aplicación. |
+| 01 | Invitar personas| Escenario que realiza el envió de la invitación a unirse a un correo aleatorio.  |
 | 02 | Crear nuevo miembro | Escenario que realiza la creación de un miembro con información aleatoria. |
-| 03 | Crear nueva página | Escenario que realiza la creación de una página con información aleatoria. |
-| 04 | Crear nuevo post | Escenario que realiza la creación de un nuevo post con información aleatoria y lo deja en estado borrador. |
-| 05 | Crear nuevo tag | Escenario que realiza la creación de un nuevo tag con información aleatoria. |
-| 06 | Crear nueva cuenta | Escenario que realiza la creación de una cuenta nueva con información aleatoria. |
-| 07 | Editar miembro | Escenario que realiza la modificación del primer miembro que se encuentre en el listado de miembros con información aleatoria. |
-| 08 | Editar Twitter card | Escenario que realiza la modificación de información del Twittercard de la aplicación. |
-| 09 | Editar información de mi perfil | Escenario que realiza la modificación de información del perfil con que se ingrese. Esta información se genera de forma aleatoria. |
-| 10 | Publicar post | Escenario que realiza la publicación de un post que se encuentre en estado borrador. |
-| 11 | Invitar gente con un correo aleatorio | Escenario que realiza el envió de la invitación a unirse a un correo aleatorio. |
-| 12 | Listar todos los posts | Escenario que lista todos los posts que se encuentren creados. |
-| 13 | Modificar página | Escenario que realiza la modificación de una página existente con información aleatoria. |
-| 14 | Modificar post | Escenario que realiza la modificación de un post existente con información aleatoria. |
-| 15 | Listar todas las páginas | Escenario que lista todas los paginas que se encuentren creados. |
-| 16 | Búsqueda de post | Escenario que realiza la búsqueda de un post. |
-| 17 | Eliminar miembro | Escenario que realiza el borrado del primer miembro que se encuentre en el listado de miembros. |
-| 18 | Eliminar primera página | Escenario que realiza el borrado de la primera página que se encuentre en el listado de páginas. |
-| 19 | Eliminar post | Escenario que realiza el borrado del primer post que se encuentre en el listado de posts. |
-| 20 | Cambiar password | Escenario que realiza el cambio de password del usuario administrador de la aplicación. |
+| 03 | Editar miembro| Escenario que realiza la modificación del primer miembro que se encuentre en el listado de miembros con información aleatoria. |
+| 04 | Cambiar password | Escenario que realiza el cambio de password del usuario administrador de la aplicación. |
+| 05 | Crear Post | Escenario que realiza la creación de un nuevo post con información aleatoria y lo deja en estado borrador. |
+| 06 | Modificar post | Escenario que realiza la modificación de un post existente con información aleatoria. |
+| 07 | Crear página | Escenario que realiza la creación de una página con información aleatoria. |
+| 08 | Modificar página | Escenario que realiza la modificación de una página existente con información aleatoria. |
+
+### Estrategias de generación de datos
+- Generación de Datapools a priori: el proyecto cuenta con un archivo llamado `index.js` que le permitirá generar los archivos `Accounts.json`, `Posts.json` y `Pages.json` que serán utilizados para la realización de las pruebas.
+- Generación de Datapools dinámicos: para esta estrategia se hará uso del API de generación de datos aleatorios Mockaroo (https://mockaroo.com/), y se lanzará cada vez que se ejecute un escenario de prueba.
+- Generación de datos online: para la generación de datos online se hará uso de la librería Faker (https://fakerjs.dev/) que permitirá ir generando datos aleatorios a medida que sean solicitados.
+
+
+En el siguiente documento podrá encontrar la información más detallada acerca de las pruebas realizadas, su objetivo, resultado esperado y estrategia de generación de datos utilizada. 
+
+[EscenariosDePruebasAutomatizacionGhost.xlsx](https://github.com/haibergalindouniandes/test_e2e_cypress_ghost/files/10099991/EscenariosDePruebasAutomatizacionGhost.xlsx)
